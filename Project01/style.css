@@ -1,0 +1,19 @@
+h1 {
+Color: #2c352f;
+ font-family: "Helvetica", sans-serif;
+}
+
+h2 {
+Color:#3c4e3d;
+}
+
+ body {
+background-color: #c4bda6;
+padding: 10px;
+ }
+
+ p{
+color:#665d41;
+font-family: "Helvetica", sans-serif;
+margin-bottom: 16px;
+ }

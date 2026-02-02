@@ -1,3 +1,4 @@
+
 ## Project Purpose
 <p> The Purpose of this project is to showcase my different goals for this class as well as provide insight to my interests. 
 
